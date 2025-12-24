@@ -2,6 +2,16 @@
 
 A full-stack Firebase + React prototype for an AI-powered IT helpdesk with ticket management, KB retrieval, and metrics dashboard.
 
+## Live Demo
+
+**[Try the live demo here](https://helpdesk-ai-1e028.web.app/)**
+
+Experience the chatbot in action:
+- Ask IT support questions (e.g., "How do I reset my password?")
+- Create and manage support tickets
+- Test the AI-powered knowledge base retrieval
+- Sign in with Google to explore full features
+
 ## Features
 
 - **AI Chat Assistant**: OpenAI GPT-powered helpdesk with intent detection
