@@ -1,0 +1,19 @@
+{
+  "name": "helpdesk-bot",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "functions",
+    "shared",
+    "scripts"
+  ],
+  "scripts": {
+    "dev:client": "yarn workspace client dev",
+    "build:client": "yarn workspace client build",
+    "dev:functions": "yarn workspace functions build:watch",
+    "build:functions": "yarn workspace functions build",
+    "deploy": "./scripts/deploy.sh"
+  },
+  "packageManager": "yarn@3.6.0"
+}
